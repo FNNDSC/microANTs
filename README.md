@@ -18,3 +18,11 @@ skopeo copy docker://docker.io/fnndsc/n4biasfieldcorrection:latest docker://ghcr
 ## Images We Provide
 
 - `N4BiasFieldCorrection`: see [FNNDSC/pl-N4BiasFieldCorrection](https://github.com/FNNDSC/pl-N4BiasFieldCorrection)
+
+## How Good Is It?
+
+The compressed size of an ANTs container is 781MB. Our image containing only `N4BiasFieldCorrection` is 35MB (96% smaller).
+
+## See Also
+
+- https://repronim.org/neurodocker/user_guide/minify.html
